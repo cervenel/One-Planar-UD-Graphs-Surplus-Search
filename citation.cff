@@ -1,6 +1,10 @@
 cff-version: 1.2.0
+type: software
 title: One-Planar-UD-Graphs-Surplus-Search
 message: "If you use this software, please cite it using the metadata from this file."
+authors:
+  - family-names: Červenková
+    given-names: Eliška
 version: v1.0-journal
 doi: 10.5281/zenodo.25384428
 repository-code: https://github.com/cervenel/One-Planar-UD-Graphs-Surplus-Search
