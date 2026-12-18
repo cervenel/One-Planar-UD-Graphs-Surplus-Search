@@ -58,8 +58,8 @@ The results are exported as a CSV file with the following columns:
 
 ## Reproducibility
 
-The version of the script used for the results in the paper presented at EuroCG 2026 is preserved as [Release v1.0](../../releases/tag/v1.0-conference).
-The `main` branch (and [Release v1.0](../../releases/tag/v1.0-journal)) contains updated logic to search for the maximum possible surplus across the parameter ranges.
+The version of the script used for the results in the paper presented at EuroCG 2026 is preserved as [Release v1.0-conference](../../releases/tag/v1.0-conference).
+The `main` branch (and [Release v1.0-journal](../../releases/tag/v1.0-journal)) contains updated logic to search for the maximum possible surplus across the parameter ranges.
 
 Archived on Zenodo: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25384428.svg)](https://doi.org/10.5281/zenodo.25384428)
 
